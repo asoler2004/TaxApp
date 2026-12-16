@@ -1,0 +1,18 @@
+2026-12-16 15:47:09,919  INFO      __main__  === VAT Engine  |  period 2024-11 ===
+2026-12-16 15:47:09,925  INFO      src.loader  Loaded 12 sales invoices from C:\Users\a_b_s\TaxApp\vat_engine\data\input\sales.csv
+2026-12-16 15:47:09,927  INFO      src.loader  Loaded 10 purchase invoices from C:\Users\a_b_s\TaxApp\vat_engine\data\input\purchases.csv
+2026-12-16 15:47:09,928  INFO      src.loader  Loaded 4 adjustments from C:\Users\a_b_s\TaxApp\vat_engine\data\input\adjustments.csv
+2026-12-16 15:47:09,928  INFO      src.engine  Period 2024-11 | debit=52710.00 credit=21105.00 perceptions=1550.00 retentions=270.00 carry_in=0 net=29785.00 payable=29785.00 carry_out=0
+2026-12-16 15:47:09,928  WARNING   src.engine  Reconciliation FAILED: gross_debit 52710.00 != agency 52110.00 (diff 600.00)
+2026-12-16 15:47:09,928  WARNING   src.engine  Reconciliation FAILED: gross_credit 21105.00 != agency 20985.00 (diff 120.00)
+2026-12-16 15:47:09,931  INFO      src.reporter  Text report written to C:\Users\a_b_s\TaxApp\vat_engine\data\output\vat_report_2024-11.txt
+2026-12-16 15:47:09,939  INFO      src.reporter  CSV report written to C:\Users\a_b_s\TaxApp\vat_engine\data\output\vat_report_2024-11.csv
+2026-12-16 15:48:28,490  INFO      __main__  === VAT Engine  |  period 2024-11 ===
+2026-12-16 15:48:28,491  INFO      src.loader  Loaded 12 sales invoices from C:\Users\a_b_s\TaxApp\vat_engine\data\input\sales.csv
+2026-12-16 15:48:28,492  INFO      src.loader  Loaded 10 purchase invoices from C:\Users\a_b_s\TaxApp\vat_engine\data\input\purchases.csv
+2026-12-16 15:48:28,493  INFO      src.loader  Loaded 4 adjustments from C:\Users\a_b_s\TaxApp\vat_engine\data\input\adjustments.csv
+2026-12-16 15:48:28,493  INFO      src.engine  Period 2024-11 | debit=52710.00 credit=21105.00 perceptions=1550.00 retentions=270.00 carry_in=0 net=29785.00 payable=29785.00 carry_out=0
+2026-12-16 15:48:28,493  INFO      src.engine  Reconciliation OK: gross_debit 52710.00 ~ agency 52710.00
+2026-12-16 15:48:28,493  INFO      src.engine  Reconciliation OK: gross_credit 21105.00 ~ agency 21105.00
+2026-12-16 15:48:28,494  INFO      src.reporter  Text report written to C:\Users\a_b_s\TaxApp\vat_engine\data\output\vat_report_2024-11.txt
+2026-12-16 15:48:28,495  INFO      src.reporter  CSV report written to C:\Users\a_b_s\TaxApp\vat_engine\data\output\vat_report_2024-11.csv

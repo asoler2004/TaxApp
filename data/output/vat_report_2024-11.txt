@@ -1,0 +1,33 @@
+─────────────────────────────────────────────────────────────────
+                   VAT RETURN  –  Period 2024-11                 
+─────────────────────────────────────────────────────────────────
+  SALES (DEBIT)
+    Type A @ 21%      net:     222,000.00  vat:      46,620.00
+    Type A @ 10.5%    net:      58,000.00  vat:       6,090.00
+    Gross debit                                 52,710.00
+─────────────────────────────────────────────────────────────────
+  PURCHASES (CREDIT)
+    Goods    @ 21%    net:      60,000.00  vat:      12,600.00
+    Goods    @ 10.5%  net:      14,000.00  vat:       1,470.00
+    Services @ 21%    net:      29,000.00  vat:       6,090.00
+    Services @ 10.5%  net:       9,000.00  vat:         945.00
+    Gross credit                                21,105.00
+─────────────────────────────────────────────────────────────────
+  ADJUSTMENTS
+    Perceptions applied                          1,550.00
+    Retentions applied                             270.00
+─────────────────────────────────────────────────────────────────
+  BALANCE
+    Credit carried in from previous month            0.00
+    Net position  [PAYABLE]                     29,785.00
+    Tax payable                                 29,785.00
+    Credit carried forward                           0.00
+─────────────────────────────────────────────────────────────────
+  RECONCILIATION AGAINST AGENCY TOTALS     OK
+    Agency debit                                52,710.00
+    Computed debit                              52,710.00
+    Agency credit                               21,105.00
+    Computed credit                             21,105.00
+─────────────────────────────────────────────────────────────────
+
+No manual changes detected. Working copy matches the original.
