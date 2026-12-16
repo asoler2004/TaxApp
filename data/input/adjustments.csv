@@ -1,5 +1,5 @@
-adjustment_id,date,counterpart_name,counterpart_tax_id,adjustment_type,tax_rate,amount,notes
-PER-0001,2024-11-05,AFIP General,80-00000001-0,perception,21,1200.00,AFIP perception on bank credit
-PER-0002,2024-11-15,ProvincialAgency,80-00000002-0,perception,21,350.00,Provincial IIBB perception
-RET-0001,2024-11-20,ClientAlpha SA,30-71234567-0,retention,21,180.00,Retention withheld by client
-RET-0002,2024-11-28,ClientBeta Corp,30-82345678-1,retention,21,90.00,Retention withheld by client
+adjustment_id,date,counterpart,counterparttax,adjustment_type,tax_rate,amount,notes
+PER-0001,2024-11-05,AFIP General,00-00000001-0,perception,21,1200.00,AFIP perception on bank credit
+PER-0002,2024-11-15,ProvincialAgency,00-00000002-0,perception,21,350.00,Provincial IIBB perception
+RET-0001,2024-11-20,ClientAlpha SA,00-71234567-0,retention,21,180.00,Retention withheld by client
+RET-0002,2024-11-28,ClientBeta Corp,00-82345678-1,retention,21,90.00,Retention withheld by client
